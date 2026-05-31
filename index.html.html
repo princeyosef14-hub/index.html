@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأستاذ يوسف محمود | معلم رياضيات</title>
+    <!-- استدعاء خط Cairo وتنسيقات Tailwind الحديثة -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- شريط التنقل (Navbar) -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600">أ. يوسف محمود</a>
+            <div class="space-x-reverse space-x-6 hidden md:flex">
+                <a href="#about" class="hover:text-indigo-600 transition">من أنا</a>
+                <a href="#education" class="hover:text-indigo-600 transition">المؤهلات</a>
+                <a href="#skills" class="hover:text-indigo-600 transition">المهارات</a>
+                <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">تواصل معي</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- الواجهة الرئيسية (Hero Section) -->
+    <section class="bg-gradient-to-r from-indigo-600 to-blue-700 text-white py-20 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">يوسف محمود توفيق محمد</h1>
+            <p class="text-xl md:text-2xl opacity-90 mb-8">معلم رياضيات طموح | أركز على تبسيط المفاهيم واستخدام التكنولوجيا التعليمية</p>
+            <a href="#contact" class="bg-white text-indigo-600 font-semibold px-8 py-3 rounded-full shadow-lg hover:bg-slate-100 transition">طلب السيرة الذاتية الكاملة</a>
+        </div>
+    </section>
+
+    <!-- قسم من أنا (About Me) -->
+    <section id="about" class="py-16 container mx-auto px-6">
+        <div class="bg-white rounded-2xl shadow-sm p-8 md:p-12 max-w-4xl mx-auto border border-slate-100">
+            <h2 class="text-3xl font-bold text-indigo-600 mb-6 border-b-2 border-indigo-100 pb-2">بطاقة تعريفية</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-lg">
+                <p><strong>العمر:</strong> 24 سنة (مواليد 27/10/2001)</p>
+                <p><strong>التخصص:</strong> تدريس مادة الرياضيات (الماث)</p>
+                <p class="md:col-span-2 text-slate-600 leading-relaxed mt-2">
+                    شغوف بنقل المعرفة الرياضية للطلاب بأساليب مبتكرة تعتمد على الفهم لا الحفظ. أسعى للانضمام إلى المنظومة التعليمية المتميزة في دولة الكويت (حكومي / خاص) للمساهمة في تطوير مهارات الطلاب الحسابية والمنطقية.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- المؤهلات والخبرات (Education & Experience) -->
+    <section id="education" class="py-16 bg-slate-100">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">المؤهلات والخبرة العملية</h2>
+            
+            <div class="space-y-8">
+                <!-- مؤهل 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-indigo-600">
+                    <span class="text-sm font-semibold text-indigo-600">الشهادة الجامعية</span>
+                    <h3 class="text-xl font-bold mt-1">[اكتب هنا شهادتك: مثلاً بكالوريوس تربية أو علوم رياضيات]</h3>
+                    <p class="text-slate-500 text-sm">[اسم الجامعة، سنة التخرج]</p>
+                </div>
+
+                <!-- خبرة 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-emerald-500">
+                    <span class="text-sm font-semibold text-emerald-500">الخبرة المهنية</span>
+                    <h3 class="text-xl font-bold mt-1">[اكتب هنا اسم المدرسة التي تدربت أو اشتغلت فيها]</h3>
+                    <p class="text-slate-500 text-sm">[الفترة الزمنية: من .. إلى ..]</p>
+                    <p class="text-slate-600 mt-2">تدريس مناهج الرياضيات للمراحل [اكتب المرحلة: ابتدائي/متوسط/ثانوي] وتطبيق استراتيجيات التعلم النشط.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المهارات (Skills) -->
+    <section id="skills" class="py-16 container mx-auto px-6 max-w-4xl">
+        <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">أبرز المهارات</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 font-semibold text-slate-700">تبسيط المعادلات الصعبة</div>
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 font-semibold text-slate-700">إدارة الصف بذكاء</div>
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 font-semibold text-slate-700">التعليم الإلكتروني (Teams/Zoom)</div>
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 font-semibold text-slate-700">التعامل مع الفروق الفردية</div>
+        </div>
+    </section>
+
+    <!-- تواصل معي (Contact) -->
+    <section id="contact" class="py-16 bg-indigo-900 text-white text-center px-6">
+        <div class="max-w-xl mx-auto">
+            <h2 class="text-3xl font-bold mb-4">هل ترغب في التعاقد معي؟</h2>
+            <p class="opacity-80 mb-8">متاح للمقابلات الشخصية (أونلاين أو حضورياً) للتعاقد مع مدارس الكويت.</p>
+            <div class="space-y-4 text-lg">
+                <p>📞 <strong>رقم الهاتف / واتساب:</strong> [اكتب رقمك هنا مع كود الدولة]</p>
+                <p>✉️ <strong>البريد الإلكتروني:</strong> [اكتب إيميلك هنا]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الحقوق -->
+    <footer class="bg-indigo-950 text-slate-400 py-6 text-center text-sm">
+        <p>&copy; 2026 أ. يوسف محمود. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
